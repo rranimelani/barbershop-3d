@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Barbershop 3D</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+"three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
+</script>
+</head>
+<body>
+<div id="panel">
+  <h1>Barbershop 3D</h1>
+  <div>Rani Melani · 5520125059<br>Nismara Ayudia · 5520125056</div>
+  <h2>Benda (bisa klik di layar)</h2>
+  <select id="pilih"></select>
+  <div class="grid">
+    <button data-t="x-">← Kiri</button><button data-t="x+">Kanan →</button>
+    <button data-t="z-">↑ Mundur</button><button data-t="z+">↓ Maju</button>
+    <button data-t="y+">Naik</button><button data-t="y-">Turun</button>
+    <button data-t="r-">⟲ Putar</button><button data-t="r+">Putar ⟳</button>
+    <button data-t="s+">Besarkan</button><button data-t="s-">Kecilkan</button>
+  </div>
+  <button id="reset">Reset benda</button>
+  <h2>Kamera</h2>
+  <div class="grid"><button id="depan">Tampak depan</button><button id="atas">Tampak atas</button></div>
+  <h2>Cahaya</h2>
+  <label>Intensitas <input id="intensitas" type="range" min="0" max="3" step="0.1" value="1"></label>
+  <label>Warna <input id="warna" type="color" value="#ffffff"></label>
+  <button id="mode">Mode malam</button>
+  <h2>Tampilan</h2>
+  <div class="grid"><button id="flat">Flat / Smooth</button><button id="wire">Wireframe</button></div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

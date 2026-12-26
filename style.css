@@ -1,0 +1,9 @@
+body{margin:0;overflow:hidden;font-family:system-ui,sans-serif}
+canvas{display:block}
+#panel{position:fixed;top:10px;left:10px;width:220px;max-height:calc(100vh - 40px);overflow:auto;padding:12px;border-radius:10px;background:#14213de6;color:#fff;font-size:13px}
+h1{font-size:17px;margin:0}h2{font-size:13px;margin:12px 0 6px;color:#ffcf8a}
+button,select{width:100%;padding:6px;margin:2px 0;border:0;border-radius:5px;cursor:pointer}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:4px}.grid button{margin:0}
+label{display:flex;justify-content:space-between;align-items:center;margin:4px 0}
+input[type=range]{width:130px}
+@media(max-width:600px){#panel{top:auto;bottom:0;left:0;right:0;width:auto;max-height:42vh;border-radius:10px 10px 0 0}}
